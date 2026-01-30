@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {
+      "name": "Selection sort 1",
+      "setup": "",
+      "run": "javac SelectionSort.java && java SelectionSort",
+      "input": "5 23 1 -1 14 50",
+      "output": "Enter the number of elements: \r\nEnter the elements:\r\nArray before sorting: 23 1 -1 14 50 \r\nArray after iteration 1: -1 1 23 14 50 \r\nArray after iteration 2: -1 1 23 14 50 \r\nArray after iteration 3: -1 1 14 23 50 \r\nArray after iteration 4: -1 1 14 23 50 \r\nArray after sorting: -1 1 14 23 50 ",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    }
+  ]
+}
